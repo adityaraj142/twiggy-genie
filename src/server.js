@@ -43,7 +43,13 @@ export function createApp() {
     res.json(createUser(profileSchema.parse(req.body)));
   });
   app.get('/api/profile',auth,(req,res)=>res.json(getUser(req.user.id)));
-  app.put('/api/profile',auth,(req,res)=>res.json({profile:updateProfile(req.user.id,{...req.user.profile,...req.body})}));
+  app.put('/api/profile',auth,(req,res)=>{
+    const profile={...req.user.profile,...req.body};
+    if(req.body.city&&req.body.city!==req.user.profile.city&&req.body.lat===undefined&&req.body.lng===undefined){
+      delete profile.lat;delete profile.lng;
+    }
+    res.json({profile:updateProfile(req.user.id,profile)});
+  });
   app.get('/api/catalog',auth,(req,res)=>{
     res.json(invokeTool(req.user.id,'search_restaurants',{query:req.query.q||undefined,limit:20}));
   });

@@ -2,6 +2,10 @@
 
 Twiggy Genie is a food-ordering assistant for the supplied India AI Open dataset. It offers an authenticated commerce API, a remote Model Context Protocol server and a web chat with a live cart and order timeline. All user data and ordering decisions are enforced in the commerce layer.
 
+- Live application: https://twiggy-genie-kfkb.onrender.com/
+- Public MCP endpoint: https://twiggy-genie-kfkb.onrender.com/mcp
+- Repository: https://github.com/adityaraj142/twiggy-genie
+
 ## Run locally
 
 Requires Node.js 22.13 or newer. The original dataset contains 120 restaurants and 3,000 dishes across six cities.
@@ -112,14 +116,14 @@ Local measured run (deterministic mode):
 | Successful tasks | 40 / 40 (100%) |
 | Observed constraint violations | 0 |
 | Average MCP tool calls | 3.48 |
-| Average latency | 46 ms |
+| Average latency | 38 ms |
 | Model API cost | $0.00 |
 
 See [reports/eval-results.json](reports/eval-results.json) for the exact results and per-intent details. These measurements cover the provided sample set and local environment. Hidden tests and external LLM performance have not been measured. If evaluating a remote instance set `EVAL_BASE_URL`; external model costs are reported as unknown.
 
 ## Deployment
 
-The included Dockerfile and Render blueprint can deploy the same Express server, frontend, HTTP MCP endpoint, and SSE endpoints as one service. On Render, create a Blueprint from the public GitHub repository, select the supplied `render.yaml`, and deploy. The free plan may sleep or reset local disk across restarts. For durable hosted data, configure a persistent disk mounted on `DATA_DIR` (or deploy to a server with persistent volume storage); external hosting and uptime depend on the chosen platform.
+The included Dockerfile and Render blueprint deploy the same Express server, frontend, HTTP MCP endpoint, and SSE endpoints as one service. The public application was deployed successfully to Render's free Singapore region and verified using a fresh profile and a real MCP SDK client. To reproduce deployment, connect this public GitHub repository as a Docker web service, or create a Blueprint from `render.yaml`. The free plan may sleep or reset local disk across restarts. For durable hosted data, configure a persistent disk mounted on `DATA_DIR` (or deploy to a server with persistent volume storage); external hosting and uptime depend on the chosen platform.
 
 For local Docker:
 

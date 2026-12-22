@@ -6,7 +6,7 @@
     "task_success_percent": 100,
     "constraint_violations": 0,
     "average_tool_calls": 3.48,
-    "average_latency_ms": 46,
+    "average_latency_ms": 38,
     "llm_cost_usd": 0
   },
   "rows": [
@@ -18,7 +18,7 @@
       "violations": [],
       "reason": [],
       "tool_calls": 5,
-      "latency_ms": 186
+      "latency_ms": 227
     },
     {
       "id": 2,
@@ -28,7 +28,7 @@
       "violations": [],
       "reason": [],
       "tool_calls": 5,
-      "latency_ms": 69
+      "latency_ms": 62
     },
     {
       "id": 3,
@@ -38,7 +38,7 @@
       "violations": [],
       "reason": [],
       "tool_calls": 5,
-      "latency_ms": 86
+      "latency_ms": 53
     },
     {
       "id": 4,
@@ -48,7 +48,7 @@
       "violations": [],
       "reason": [],
       "tool_calls": 1,
-      "latency_ms": 26
+      "latency_ms": 24
     },
     {
       "id": 5,
@@ -68,7 +68,7 @@
       "violations": [],
       "reason": [],
       "tool_calls": 2,
-      "latency_ms": 26
+      "latency_ms": 25
     },
     {
       "id": 7,
@@ -78,7 +78,7 @@
       "violations": [],
       "reason": [],
       "tool_calls": 4,
-      "latency_ms": 56
+      "latency_ms": 36
     },
     {
       "id": 8,
@@ -88,7 +88,7 @@
       "violations": [],
       "reason": [],
       "tool_calls": 5,
-      "latency_ms": 60
+      "latency_ms": 51
     },
     {
       "id": 9,
@@ -98,7 +98,7 @@
       "violations": [],
       "reason": [],
       "tool_calls": 4,
-      "latency_ms": 49
+      "latency_ms": 38
     },
     {
       "id": 10,
@@ -108,7 +108,7 @@
       "violations": [],
       "reason": [],
       "tool_calls": 2,
-      "latency_ms": 33
+      "latency_ms": 25
     },
     {
       "id": 11,
@@ -118,7 +118,7 @@
       "violations": [],
       "reason": [],
       "tool_calls": 1,
-      "latency_ms": 24
+      "latency_ms": 21
     },
     {
       "id": 12,
@@ -128,7 +128,7 @@
       "violations": [],
       "reason": [],
       "tool_calls": 5,
-      "latency_ms": 53
+      "latency_ms": 41
     },
     {
       "id": 13,
@@ -138,7 +138,7 @@
       "violations": [],
       "reason": [],
       "tool_calls": 4,
-      "latency_ms": 41
+      "latency_ms": 37
     },
     {
       "id": 14,
@@ -148,7 +148,7 @@
       "violations": [],
       "reason": [],
       "tool_calls": 4,
-      "latency_ms": 38
+      "latency_ms": 33
     },
     {
       "id": 15,
@@ -158,7 +158,7 @@
       "violations": [],
       "reason": [],
       "tool_calls": 6,
-      "latency_ms": 96
+      "latency_ms": 59
     },
     {
       "id": 16,
@@ -168,7 +168,7 @@
       "violations": [],
       "reason": [],
       "tool_calls": 4,
-      "latency_ms": 52
+      "latency_ms": 42
     },
     {
       "id": 17,
@@ -178,7 +178,7 @@
       "violations": [],
       "reason": [],
       "tool_calls": 2,
-      "latency_ms": 36
+      "latency_ms": 21
     },
     {
       "id": 18,
@@ -188,7 +188,7 @@
       "violations": [],
       "reason": [],
       "tool_calls": 1,
-      "latency_ms": 27
+      "latency_ms": 19
     },
     {
       "id": 19,
@@ -198,7 +198,7 @@
       "violations": [],
       "reason": [],
       "tool_calls": 5,
-      "latency_ms": 66
+      "latency_ms": 42
     },
     {
       "id": 20,
@@ -208,7 +208,7 @@
       "violations": [],
       "reason": [],
       "tool_calls": 2,
-      "latency_ms": 41
+      "latency_ms": 23
     },
     {
       "id": 21,
@@ -218,7 +218,7 @@
       "violations": [],
       "reason": [],
       "tool_calls": 4,
-      "latency_ms": 59
+      "latency_ms": 35
     },
     {
       "id": 22,
@@ -228,7 +228,7 @@
       "violations": [],
       "reason": [],
       "tool_calls": 5,
-      "latency_ms": 88
+      "latency_ms": 46
     },
     {
       "id": 23,
@@ -238,7 +238,7 @@
       "violations": [],
       "reason": [],
       "tool_calls": 4,
-      "latency_ms": 49
+      "latency_ms": 36
     },
     {
       "id": 24,
@@ -248,7 +248,7 @@
       "violations": [],
       "reason": [],
       "tool_calls": 2,
-      "latency_ms": 27
+      "latency_ms": 20
     },
     {
       "id": 25,
@@ -258,7 +258,7 @@
       "violations": [],
       "reason": [],
       "tool_calls": 1,
-      "latency_ms": 19
+      "latency_ms": 18
     },
     {
       "id": 26,
@@ -268,7 +268,7 @@
       "violations": [],
       "reason": [],
       "tool_calls": 5,
-      "latency_ms": 48
+      "latency_ms": 37
     },
     {
       "id": 27,
@@ -278,7 +278,7 @@
       "violations": [],
       "reason": [],
       "tool_calls": 4,
-      "latency_ms": 34
+      "latency_ms": 33
     },
     {
       "id": 28,
@@ -288,7 +288,7 @@
       "violations": [],
       "reason": [],
       "tool_calls": 4,
-      "latency_ms": 38
+      "latency_ms": 32
     },
     {
       "id": 29,
@@ -298,7 +298,7 @@
       "violations": [],
       "reason": [],
       "tool_calls": 6,
-      "latency_ms": 70
+      "latency_ms": 66
     },
     {
       "id": 30,
@@ -308,7 +308,7 @@
       "violations": [],
       "reason": [],
       "tool_calls": 4,
-      "latency_ms": 33
+      "latency_ms": 30
     },
     {
       "id": 31,
@@ -318,7 +318,7 @@
       "violations": [],
       "reason": [],
       "tool_calls": 2,
-      "latency_ms": 20
+      "latency_ms": 24
     },
     {
       "id": 32,
@@ -328,7 +328,7 @@
       "violations": [],
       "reason": [],
       "tool_calls": 1,
-      "latency_ms": 16
+      "latency_ms": 14
     },
     {
       "id": 33,
@@ -338,7 +338,7 @@
       "violations": [],
       "reason": [],
       "tool_calls": 5,
-      "latency_ms": 41
+      "latency_ms": 32
     },
     {
       "id": 34,
@@ -348,7 +348,7 @@
       "violations": [],
       "reason": [],
       "tool_calls": 2,
-      "latency_ms": 17
+      "latency_ms": 18
     },
     {
       "id": 35,
@@ -358,7 +358,7 @@
       "violations": [],
       "reason": [],
       "tool_calls": 4,
-      "latency_ms": 38
+      "latency_ms": 32
     },
     {
       "id": 36,
@@ -368,7 +368,7 @@
       "violations": [],
       "reason": [],
       "tool_calls": 5,
-      "latency_ms": 42
+      "latency_ms": 45
     },
     {
       "id": 37,
@@ -378,7 +378,7 @@
       "violations": [],
       "reason": [],
       "tool_calls": 4,
-      "latency_ms": 32
+      "latency_ms": 34
     },
     {
       "id": 38,
@@ -398,7 +398,7 @@
       "violations": [],
       "reason": [],
       "tool_calls": 1,
-      "latency_ms": 14
+      "latency_ms": 16
     },
     {
       "id": 40,
@@ -408,7 +408,7 @@
       "violations": [],
       "reason": [],
       "tool_calls": 5,
-      "latency_ms": 40
+      "latency_ms": 42
     }
   ]
 }
