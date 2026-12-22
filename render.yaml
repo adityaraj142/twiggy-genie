@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: twiggy-genie
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: EVAL_ENABLED
+        value: "true"
+      - key: DATA_DIR
+        value: /app/runtime
