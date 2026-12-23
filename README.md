@@ -97,6 +97,8 @@ All endpoints except health, signup, login and evaluator token require a bearer 
 - A confirmation ID expires after five minutes and is single-use, bound to the user and cart version. High-value orders need a separate confirmation.
 - Restaurant descriptions are excluded from the agent/MCP data surface. Other catalog fields are ordinary data, rendered as text.
 - Multi-turn quantities, swaps, safe alternatives, ambiguous-request clarification, past-order memory, streaming chat, tool trace and pushed order updates.
+- Fast menu discovery accepts short dish names and common spellings. Search results include locally stored illustrative food photography, ratings, prices and delivery estimates. A user can select a recommendation to prepare a validated order preview.
+- Common food queries are handled locally; optional model interpretation has a 2.5-second timeout. Voice playback and microphone input are available in compatible browsers.
 - Browser voice input/output is available where the Web Speech API is supported. Common Hinglish confirmation words are supported. Group ordering and weather recommendations are not implemented.
 
 ## Reproducible results
@@ -115,8 +117,8 @@ Local measured run (deterministic mode):
 | Sample intents | 40 |
 | Successful tasks | 40 / 40 (100%) |
 | Observed constraint violations | 0 |
-| Average MCP tool calls | 3.48 |
-| Average latency | 38 ms |
+| Average MCP tool calls | 3.55 |
+| Average latency | 54 ms |
 | Model API cost | $0.00 |
 
 See [reports/eval-results.json](reports/eval-results.json) for the exact results and per-intent details. These measurements cover the provided sample set and local environment. Hidden tests and external LLM performance have not been measured. If evaluating a remote instance set `EVAL_BASE_URL`; external model costs are reported as unknown.
@@ -140,4 +142,4 @@ See [ARCHITECTURE.md](ARCHITECTURE.md) for the architecture diagram, data model 
 
 ### AI usage log
 
-Codex assisted with reading the brief, implementing the project, writing the MCP integration, frontend, test/evaluation scripts and documentation, and running local tests. The deterministic evaluator used no external model API. An optional OpenAI-compatible planner can be configured for natural-language interpretation. Review the implementation and verify the deployed instance before submitting. 
+Codex assisted with reading the brief, implementing the project, writing the MCP integration, frontend, test/evaluation scripts and documentation, and running local tests. The deterministic evaluator used no external model API. An optional OpenAI-compatible planner can be configured for natural-language interpretation. The local food photography sheet was generated with OpenAI ImageGen using a sixteen-dish Indian menu prompt and is illustrative. Review the implementation and verify the deployed instance before submitting.

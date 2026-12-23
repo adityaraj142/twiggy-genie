@@ -21,15 +21,20 @@
   </aside>
   <section class="main-panel">
     <div id="chatView">
-      <div class="chat-title"><div><h1>Genie <span>✦</span></h1><p>Your personal food assistant</p></div><span class="pill">● Available now</span></div>
+      <div class="chat-title"><div class="title-identity"><span class="genie-avatar" aria-hidden="true">✦</span><div><h1>Genie</h1><p>Your personal food assistant</p></div></div><div class="title-controls"><button id="readAloud" class="secondary audio-toggle" aria-label="Read replies aloud" aria-pressed="false">◖)) <span>Voice off</span></button><span class="pill">● Online</span></div></div>
       <div id="chatList" class="chat-list">
         <div id="welcome" class="welcome">
           <div class="hero-art"><span class="hero-icon">✦</span><span class="orbit">✧</span></div>
-          <h2>What are you craving?</h2><p>Tell me what sounds good, and I’ll find food that fits your preferences, budget and time.</p>
-          <div class="suggestions"><button data-prompt="Something spicy under ₹300 that arrives in 30 minutes">🌶️ Spicy under ₹300</button><button data-prompt="A light vegetarian lunch">🥗 Light vegetarian lunch</button><button data-prompt="Chicken biryani for two">🍚 Biryani for two</button><button data-prompt="Dessert under ₹150">🍮 Something sweet</button></div>
+          <h2>What are you craving?</h2><p>Tell me what sounds good. I’ll find delicious dishes that fit your taste, time and budget.</p>
+          <div class="suggestions">
+            <button data-prompt="Show me dosa under ₹300"><span class="prompt-photo food-photo" data-food="dosa"></span><span><strong>Crispy dosa</strong><small>Under ₹300</small></span><span class="prompt-arrow">↗</span></button>
+            <button data-prompt="Suggest a light vegetarian lunch"><span class="prompt-photo food-photo" data-food="salad"></span><span><strong>Light lunch</strong><small>Fresh vegetarian picks</small></span><span class="prompt-arrow">↗</span></button>
+            <button data-prompt="Find biryani"><span class="prompt-photo food-photo" data-food="biryani"></span><span><strong>Biryani</strong><small>Find your favourite</small></span><span class="prompt-arrow">↗</span></button>
+            <button data-prompt="Show desserts under ₹150"><span class="prompt-photo food-photo" data-food="dessert"></span><span><strong>Sweet treats</strong><small>Under ₹150</small></span><span class="prompt-arrow">↗</span></button>
+          </div>
         </div>
       </div>
-      <div class="composer"><form id="chatForm"><textarea id="message" rows="2" placeholder="Ask Genie to find your next meal..." aria-label="Message Genie" maxlength="1000"></textarea><div class="compose-actions"><button type="button" id="voice" class="icon-btn" title="Speak your order" aria-label="Speak your order">☊</button><button type="submit" id="send" class="send">Send <span>↗</span></button></div></form><div class="disclaimer">Genie checks diet, allergens and budget before every order.</div></div>
+      <div class="composer"><div id="thinking" class="thinking" role="status" hidden><span></span><span></span><span></span><strong>Genie is finding your food…</strong></div><form id="chatForm"><textarea id="message" rows="2" placeholder="Search dosa, biryani, food under ₹200…" aria-label="Message Genie" maxlength="1000"></textarea><div class="compose-actions"><button type="button" id="voice" class="icon-btn" title="Speak your order" aria-label="Speak your order">☊</button><button type="submit" id="send" class="send">Send <span>↗</span></button></div></form><div class="disclaimer">Genie checks diet, allergens and budget before every order.</div></div>
     </div>
     <div id="ordersView" hidden><div class="chat-title"><div><h1>Your orders</h1><p>Track deliveries and review past meals.</p></div></div><div id="orderList" class="order-list"></div></div>
   </section>
